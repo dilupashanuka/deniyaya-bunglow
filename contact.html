@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Book – Deniyaya Bungalow</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">
+    <span class="logo-main">Deniyaya Bungalow</span>
+    <span class="logo-sub">Sinharaja Forest Edge</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="attractions.html">Attractions</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="nav-hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<section style="padding:10rem 2rem 5rem;background:linear-gradient(160deg, var(--green-deep) 0%, var(--green-mid) 100%);text-align:center;">
+  <div class="hero-badge" style="display:inline-flex;margin-bottom:1.2rem;animation:fade-up .6s ease both;">Reservations</div>
+  <h1 style="font-family:var(--font-display);font-size:clamp(2.5rem,5vw,4.5rem);font-weight:300;color:var(--white);line-height:1.1;margin-bottom:.8rem;animation:fade-up .6s ease .2s both;">
+    Book your <em style="color:var(--green-pale);">escape</em>
+  </h1>
+  <p style="font-size:1rem;font-weight:300;color:rgba(255,255,255,.6);max-width:420px;margin:0 auto;animation:fade-up .6s ease .4s both;">
+    Get in touch to check availability and reserve your stay at the bungalow
+  </p>
+</section>
+
+<!-- MAIN CONTACT SECTION -->
+<section class="section" style="background:var(--cream);">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Left: Info -->
+      <div class="contact-info reveal">
+        <div class="section-label">Get In Touch</div>
+        <h2>Let's plan<br>your <em style="font-style:italic;color:var(--green-mid);">perfect stay</em></h2>
+        <p>We'd love to welcome you to our nature retreat. Reach out by phone or fill in the form — we typically respond within a few hours.</p>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📞</div>
+          <div class="contact-detail-text">
+            <h4>Phone / WhatsApp</h4>
+            <p><a href="tel:0742143181">074 214 3181</a></p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📍</div>
+          <div class="contact-detail-text">
+            <h4>Location</h4>
+            <p>Deniyaya, Southern Province<br>Sri Lanka</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">🚗</div>
+          <div class="contact-detail-text">
+            <h4>Getting Here</h4>
+            <p>10 km from Deniyaya town<br>Accessible by any vehicle</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">💰</div>
+          <div class="contact-detail-text">
+            <h4>Rate</h4>
+            <p>Rs. 25,000 per day<br>Up to 14 guests</p>
+          </div>
+        </div>
+
+        <!-- Quick Info Box -->
+        <div style="background:var(--white);border-radius:var(--radius-md);padding:1.5rem;margin-top:1.5rem;border:1px solid rgba(82,183,136,0.1);">
+          <h4 style="font-family:var(--font-display);font-size:1.1rem;color:var(--green-deep);margin-bottom:.8rem;">What's Included</h4>
+          <div style="display:flex;flex-direction:column;gap:.4rem;">
+            <span style="font-size:.85rem;color:var(--text-mid);font-weight:300;">✓ Free in-house chef &amp; cooking gas</span>
+            <span style="font-size:.85rem;color:var(--text-mid);font-weight:300;">✓ Full-time caretaker</span>
+            <span style="font-size:.85rem;color:var(--text-mid);font-weight:300;">✓ Bed linens &amp; pillows</span>
+            <span style="font-size:.85rem;color:var(--text-mid);font-weight:300;">✓ BBQ area &amp; natural pool access</span>
+            <span style="font-size:.85rem;color:var(--earth);font-weight:300;">⚠ Bring: raw materials, charcoal, towels, soap</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="booking-form reveal reveal-delay-2">
+        <h3>Booking Request</h3>
+        <p>Fill in your details and we'll confirm availability</p>
+
+        <form class="booking-form-el">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="07X XXX XXXX" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="checkin">Check-In Date</label>
+              <input type="date" id="checkin" name="checkin" required />
+            </div>
+            <div class="form-group">
+              <label for="checkout">Check-Out Date</label>
+              <input type="date" id="checkout" name="checkout" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="guests">Number of Guests</label>
+              <select id="guests" name="guests" required>
+                <option value="">Select guests</option>
+                <option>1–4 guests</option>
+                <option>5–8 guests</option>
+                <option>9–12 guests</option>
+                <option>13–14 guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="vehicle">Vehicle Type</label>
+              <select id="vehicle" name="vehicle">
+                <option value="">Select vehicle</option>
+                <option>Car / Sedan</option>
+                <option>SUV / Jeep</option>
+                <option>Van / Bus</option>
+                <option>Motorbike</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group" style="grid-column:1/-1;">
+            <label for="message">Special Requests / Message</label>
+            <textarea id="message" name="message" placeholder="Any special requirements, dietary needs, or questions..."></textarea>
+          </div>
+
+          <button type="submit" class="form-submit">✦ Send Booking Request</button>
+        </form>
+
+        <div class="form-success">
+          <div style="font-size:3rem;margin-bottom:1rem;">🌿</div>
+          <h4>Request Sent!</h4>
+          <p style="font-size:.9rem;color:var(--text-mid);margin-top:.5rem;">We'll contact you at the number provided within a few hours to confirm your booking.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- MAP -->
+    <div class="map-container reveal" style="margin-top:5rem;">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63419.36217660894!2d80.53390174999999!3d6.3303576!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae3b4ea9f9b9f4d%3A0x9e0d5a6fde8c2e47!2sDeniyaya%2C%20Sri%20Lanka!5e0!3m2!1sen!2slk!4v1710000000000!5m2!1sen!2slk"
+        loading="lazy"
+        allowfullscreen=""
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Deniyaya, Sri Lanka Map">
+      </iframe>
+    </div>
+    <p class="reveal" style="text-align:center;margin-top:1rem;font-size:.82rem;color:var(--text-light);">
+      📍 Located in Deniyaya — 10km from town center, accessible by any vehicle
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo-main">Deniyaya Bungalow</span>
+      <span class="logo-sub">Sinharaja Forest Edge</span>
+      <p>A peaceful sanctuary at the edge of the ancient Sinharaja Rain Forest, Deniyaya, Sri Lanka.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About &amp; Property</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Book Now</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Highlights</h4>
+      <ul>
+        <li><a href="#">4 Rooms, Up to 14 Guests</a></li>
+        <li><a href="#">Free In-House Chef</a></li>
+        <li><a href="#">Natural Pool</a></li>
+        <li><a href="#">BBQ Area</a></li>
+        <li><a href="#">Rs. 25,000 / Day</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:0742143181">📞 074 214 3181</a></li>
+        <li><a href="#">📍 Deniyaya, Sri Lanka</a></li>
+        <li><a href="#">10km from Deniyaya Town</a></li>
+        <li><a href="contact.html">Make a Booking</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Deniyaya Bungalow. All rights reserved.</span>
+    <span>Made with 🌿 for nature lovers</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
